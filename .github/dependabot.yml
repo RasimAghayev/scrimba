@@ -15,7 +15,7 @@ updates:
       actions:
         patterns: ["*"]
   - package-ecosystem: "npm"
-    directories: ["/","APIs","BoredBot","Homepage","Path","app","basics","development","path"]
+    directories: ["/Frontend Career Path/Module 01-Welcome to the career path/02.Your own personalized web app","/Frontend Career Path/Module 02-Web dev basics/06.Solo Project_ Hometown Homepage","/Frontend Career Path/Module 03.1-Accessible development","/Frontend Career Path/Module 08-Working with APIs/01.Intro to APIs & BoredBot"]
     target-branch: "preview"
     schedule: { interval: "weekly", day: "monday", time: "06:00", timezone: "Asia/Baku" }
     cooldown: { default-days: 7 }
